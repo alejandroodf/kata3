@@ -1,13 +1,14 @@
 package software.ulpgc.kata3.viewmodel;
 
+import java.util.HashMap;
 import java.util.Iterator;
 import java.util.Map;
 
 public class Histogram implements Iterable<Integer> {
     private final Map<Integer, Integer> map;
 
-    public Histogram(Map<Integer, Integer> map) {
-        this.map = map;
+    public Histogram() {
+        this.map = new HashMap<>();
     }
 
     public void add(int bin){
@@ -15,7 +16,7 @@ public class Histogram implements Iterable<Integer> {
 
     }
 
-    private Integer count(int bin) {
+    public Integer count(int bin) {
         return map.getOrDefault(bin, 0);
     }
 

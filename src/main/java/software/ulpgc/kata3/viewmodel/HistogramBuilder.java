@@ -13,11 +13,11 @@ public class HistogramBuilder {
     }
 
     public Histogram buildWith(List<Movie> movieList){
-        Histogram histograma = new Histogram();
+        Histogram histogram = new Histogram();
         for(Movie movie : movieList){
-            histograma.add(binOf(movie));
+            histogram.add(binOf(movie));
         }
-        return histograma;
+        return histogram;
     }
 
     private int binOf(Movie movie) {
